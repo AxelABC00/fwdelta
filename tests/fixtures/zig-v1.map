@@ -1,0 +1,122 @@
+     VMA      LMA     Size Align Out     In      Symbol
+ 8000000  8000000       20     4 .isr_vector
+ 8000000  8000000       20     4         startup.o:(.isr_vector)
+ 8000000  8000000       20     1                 vectors
+ 8000020  8000020      52e     4 .text
+ 8000020  8000020        a     4         startup.o:(.text.reset_handler)
+ 8000020  8000020        0     1                 $t
+ 8000021  8000021        a     1                 reset_handler
+ 800002c  800002c        6     4         startup.o:(.text.default_handler)
+ 800002c  800002c        0     1                 $t
+ 800002d  800002d        6     1                 default_handler
+ 800002d  800002d        6     1                 uart_handler
+ 800002d  800002d        6     1                 spi_handler
+ 8000034  8000034       14     4         main.o:(.text.blink)
+ 8000034  8000034        0     1                 $t
+ 8000035  8000035       14     1                 blink
+ 8000048  8000048       62     4         main.o:(.text.main)
+ 8000048  8000048        0     1                 $t
+ 8000049  8000049       62     1                 main
+ 80000ac  80000ac      192     4         main.o:(.text.scale)
+ 80000ac  80000ac        0     1                 $t
+ 80000ad  80000ad      192     1                 scale
+ 8000240  8000240      10e     4         log.o:(.text.log_line)
+ 8000240  8000240        0     1                 $t
+ 8000241  8000241      10e     1                 log_line
+ 8000350  8000350       16     4         filter.o:(.text.filter_step)
+ 8000350  8000350        0     1                 $t
+ 8000351  8000351       16     1                 filter_step
+ 8000368  8000368       44     4         filter.o:(.text._ZN3dsp13MovingAverageIiLi8EE4stepEi)
+ 8000368  8000368        0     1                 $t
+ 8000369  8000369       44     1                 dsp::MovingAverage<int, 8>::step(int)
+ 80003ac  80003ac      198     4         libutil.a(crc.o):(.text.crc32)
+ 80003ac  80003ac        0     1                 $t
+ 80003ad  80003ad      198     1                 crc32
+ 8000544  8000544        a     4         <internal>:(.text.thunk)
+ 800054e  800054e       9a     2 .rodata
+ 800054e  800054e       18     1         <internal>:(.rodata.str1.1)
+ 8000566  8000566       80     2         main.o:(.rodata.sine)
+ 8000566  8000566       80     1                 sine
+ 80005e6  80005e6        2     1         . = ALIGN(4)
+ 80005e8  80005e8        c     4 .ARM.extab.text.main
+ 80005e8  80005e8        c     4         main.o:(.ARM.extab.text.main)
+ 80005f4  80005f4        c     4 .ARM.extab.text.scale
+ 80005f4  80005f4        c     4         main.o:(.ARM.extab.text.scale)
+ 8000600  8000600        c     4 .ARM.extab.text.log_line
+ 8000600  8000600        c     4         log.o:(.ARM.extab.text.log_line)
+ 800060c  800060c        c     4 .ARM.extab.text._ZN3dsp13MovingAverageIiLi8EE4stepEi
+ 800060c  800060c        c     4         filter.o:(.ARM.extab.text._ZN3dsp13MovingAverageIiLi8EE4stepEi)
+ 8000618  8000618        c     4 .ARM.extab.text.crc32
+ 8000618  8000618        c     4         libutil.a(crc.o):(.ARM.extab.text.crc32)
+ 8000624  8000624       48     4 .ARM.exidx
+ 8000624  8000624       48     4         <internal>:(.ARM.exidx)
+20000000  800066c       30     4 .ramfunc
+20000000  800066c       2e     4         main.o:(.ramfunc)
+20000000  800066c        0     1                 $t
+20000001  800066d       2e     1                 flash_wait
+2000002e  800069a        2     1         . = ALIGN(4)
+20000030  800069c        4     4 .data
+20000030  800069c        0     1         data_start = .
+20000030  800069c        4     4         main.o:(.data.boot_count)
+20000030  800069c        4     1                 boot_count
+20000034  80006a0        0     1         . = ALIGN(4)
+20000034  80006a0        0     1         data_end = .
+20000034 20000034      1ac     4 .bss
+20000034 20000034        0     1         bss_start = .
+20000034 20000034        4     4         main.o:(.bss.adc)
+20000034 20000034        4     1                 adc
+20000038 20000038      100     1         main.o:(.bss.buffer)
+20000038 20000038      100     1                 buffer
+20000138 20000138       80     1         log.o:(.bss.buffer)
+20000138 20000138       80     1                 buffer
+200001b8 200001b8        4     4         log.o:(.bss.head)
+200001b8 200001b8        4     1                 head
+200001bc 200001bc       24     4         filter.o:(.bss._ZN3dsp7averageE)
+200001bc 200001bc       24     1                 dsp::average
+200001e0 200001e0        0     1         . = ALIGN(4)
+200001e0 200001e0        0     1         bss_end = .
+200001e0 200001e0      400     1 .stack
+200001e0 200001e0        0     1         . = ALIGN(8)
+200001e0 200001e0      400     1         . += 0x400
+200005e0 200005e0        0     1         stack_top = .
+200005e0 200005e0        0     1 data_load = LOADADDR(.ramfunc)
+       0        0       64     1 .debug_abbrev
+       0        0       14     1         startup.o:(.debug_abbrev)
+      14       14       14     1         main.o:(.debug_abbrev)
+      28       28       14     1         log.o:(.debug_abbrev)
+      3c       3c       14     1         filter.o:(.debug_abbrev)
+      50       50       14     1         libutil.a(crc.o):(.debug_abbrev)
+       0        0       be     1 .debug_info
+       0        0       26     1         startup.o:(.debug_info)
+      26       26       26     1         main.o:(.debug_info)
+      4c       4c       26     1         log.o:(.debug_info)
+      72       72       26     1         filter.o:(.debug_info)
+      98       98       26     1         libutil.a(crc.o):(.debug_info)
+       0        0       58     1 .debug_ranges
+       0        0       18     1         startup.o:(.debug_ranges)
+      18       18       28     1         main.o:(.debug_ranges)
+      40       40       18     1         filter.o:(.debug_ranges)
+       0        0       3f     1 .debug_str
+       0        0       3f     1         <internal>:(.debug_str)
+       0        0       28     1 .comment
+       0        0       28     1         <internal>:(.comment)
+       0        0       41     1 .ARM.attributes
+       0        0       41     1         startup.o:(.ARM.attributes)
+       0        0      1a8     4 .debug_frame
+       0        0       4c     4         startup.o:(.debug_frame)
+      4c       4c       94     4         main.o:(.debug_frame)
+      e0       e0       38     4         log.o:(.debug_frame)
+     118      118       50     4         filter.o:(.debug_frame)
+     168      168       40     4         libutil.a(crc.o):(.debug_frame)
+       0        0      499     1 .debug_line
+       0        0       5e     1         startup.o:(.debug_line)
+      5e       5e      1f5     1         main.o:(.debug_line)
+     253      253      12e     1         log.o:(.debug_line)
+     381      381       8b     1         filter.o:(.debug_line)
+     40c      40c       8d     1         libutil.a(crc.o):(.debug_line)
+       0        0      2e0     4 .symtab
+       0        0      2e0     4         <internal>:(.symtab)
+       0        0      14f     1 .shstrtab
+       0        0      14f     1         <internal>:(.shstrtab)
+       0        0      1a6     1 .strtab
+       0        0      1a6     1         <internal>:(.strtab)

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fwdelta"
+description = "Tells what uses flash and RAM in a firmware ELF, and what grew between two builds"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dynamic = ["version"]
+dependencies = ["pyelftools>=0.31"]
+
+[project.optional-dependencies]
+# Version 2 of the MCP SDK needs Python 3.11; the CLI works without it.
+mcp = ["mcp>=2,<3; python_version >= '3.11'"]
+test = ["pytest>=8"]
+
+[project.scripts]
+fwdelta = "fwdelta.cli:main"
+
+[project.urls]
+Repository = "https://github.com/AxelABC00/fwdelta"
+
+[tool.hatch.version]
+path = "src/fwdelta/__init__.py"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,26 @@
+zig-v1.elf  :
+section                                                size        addr
+.isr_vector                                              32   134217728
+.text                                                  1326   134217760
+.rodata                                                 154   134219086
+.ARM.extab.text.main                                     12   134219240
+.ARM.extab.text.scale                                    12   134219252
+.ARM.extab.text.log_line                                 12   134219264
+.ARM.extab.text._ZN3dsp13MovingAverageIiLi8EE4stepEi     12   134219276
+.ARM.extab.text.crc32                                    12   134219288
+.ARM.exidx                                               72   134219300
+.ramfunc                                                 48   536870912
+.data                                                     4   536870960
+.bss                                                    428   536870964
+.stack                                                 1024   536871392
+.debug_abbrev                                           100           0
+.debug_info                                             190           0
+.debug_ranges                                            88           0
+.debug_str                                               63           0
+.comment                                                 40           0
+.ARM.attributes                                          65           0
+.debug_frame                                            424           0
+.debug_line                                            1177           0
+Total                                                  5295
+
+

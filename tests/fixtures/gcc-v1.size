@@ -1,0 +1,21 @@
+gcc-v1.elf  :
+section           size        addr
+.isr_vector         32   134217728
+.text              376   134217760
+.rodata            156   134218136
+.ramfunc            16   536870912
+.data                4   536870928
+.bss               428   536870932
+.stack            1024   536871360
+.debug_info        495           0
+.debug_abbrev      469           0
+.debug_aranges     200           0
+.debug_rnglists    125           0
+.debug_line        643           0
+.debug_str         524           0
+.comment            56           0
+.ARM.attributes     46           0
+.debug_frame       296           0
+Total             4890
+
+
